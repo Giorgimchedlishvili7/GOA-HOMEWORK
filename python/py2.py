@@ -1,0 +1,10 @@
+programming_languages = 'Python JavaScript Java C++ C# TypeScript PHP Swift Kotlin Ruby Go Rust SQL Scala Bash'
+upper_languages = programming_languages.upper()
+programming_split = upper_languages.split()
+new_languages = ' '.join(programming_split)
+lower_languages = new_languages.lower()
+print(programming_languages)
+print(upper_languages)
+print(programming_languages)
+print(new_languages)
+print(lower_languages)
